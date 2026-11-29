@@ -1,0 +1,15 @@
+{
+  "name": "Campingchefen",
+  "short_name": "Campingchefen",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#1b4332",
+  "theme_color": "#1b4332",
+  "icons": [
+    {
+      "src": "/src/assets/images/camping_app_icon_1795858499670.jpg",
+      "sizes": "512x512",
+      "type": "image/jpeg"
+    }
+  ]
+}
